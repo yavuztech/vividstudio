@@ -1,0 +1,115 @@
+<resources>
+    <string name="app_name">VividStudio Photo Editor</string>
+
+    <string name="common_back">Back</string>
+    <string name="common_original">Original</string>
+    <string name="common_save">Save</string>
+    <string name="common_saved">Saved</string>
+    <string name="common_error_with_message">Error: %1$s</string>
+    <string name="common_preview_content_description">Preview</string>
+    <string name="common_error_prefix">Error: %1$s</string>
+
+    <string name="permission_storage_required">Storage permission required on Android 9 and below</string>
+
+    <!-- Errors -->
+    <string name="error_unexpected">Unexpected error</string>
+    <string name="error_bitmap_decode_failed">Could not load image</string>
+    <string name="error_no_images_selected">No images selected</string>
+    <string name="error_collage_min_two_images">Select at least 2 photos for a collage</string>
+    <string name="error_no_images_loaded">No images loaded</string>
+    <string name="error_no_collage_to_export">No collage to export</string>
+    <string name="error_no_image_to_export">No image to export</string>
+
+    <string name="error_ai_enhance_unavailable">AI enhancement is not available right now</string>
+    <string name="error_ai_enhance_failed">AI enhancement failed</string>
+
+    <string name="home_pick_photo">Pick a photo</string>
+    <string name="home_pick_photo_desc">Edit a single photo</string>
+    <string name="home_create_collage">Create collage</string>
+    <string name="home_create_collage_desc">Combine up to 5 photos</string>
+    <string name="home_settings">Settings</string>
+
+    <string name="editor_title">Editor</string>
+    <string name="editor_before">Before</string>
+    <string name="editor_preview_none">No preview</string>
+    <string name="editor_undo">Undo</string>
+    <string name="editor_redo">Redo</string>
+
+    <string name="editor_rotate_left">Rotate -90</string>
+    <string name="editor_rotate_right">Rotate +90</string>
+
+    <string name="editor_crop">Crop</string>
+    <string name="editor_crop_original">Original</string>
+
+    <string name="editor_brightness">Brightness: %1$.2f</string>
+    <string name="editor_contrast">Contrast: %1$.2f</string>
+    <string name="editor_saturation">Saturation: %1$.2f</string>
+    <string name="editor_warmth">Warmth: %1$.2f</string>
+    <string name="editor_vignette">Vignette: %1$.2f</string>
+    <string name="editor_sharpen">Sharpen: %1$.2f</string>
+
+    <string name="editor_filters">Filters</string>
+    <string name="editor_filter_none">None</string>
+    <string name="editor_filter_gray">Gray</string>
+    <string name="editor_filter_sepia">Sepia</string>
+    <string name="editor_filter_vintage">Vintage</string>
+    <string name="editor_filter_matte">Matte</string>
+    <string name="editor_filter_vivid">Vivid</string>
+    <string name="editor_filter_cool">Cool</string>
+    <string name="editor_filter_warm">Warm</string>
+    <string name="editor_filter_noir">Noir</string>
+    <string name="editor_filter_rose">Rose</string>
+    <string name="editor_filter_ocean">Ocean</string>
+    <string name="editor_filter_sunset">Sunset</string>
+
+    <string name="editor_preset_save">Save preset</string>
+    <string name="editor_reset">Reset</string>
+    <string name="editor_presets">Presets</string>
+
+    <string name="editor_ai_enhance">AI Enhance</string>
+
+    <string name="preset_default_name">Preset %1$d</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_rate_app">Rate this app</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_notifications_status_on">On</string>
+    <string name="settings_notifications_status_off">Off</string>
+    <string name="settings_crashlytics_test">Send test crash (debug)</string>
+    <string name="settings_export_quality">Export quality: %1$d</string>
+    <string name="settings_default_saturation">Default saturation: %1$.2f</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">System</string>
+    <string name="settings_language_turkish">Turkish</string>
+    <string name="settings_language_english">English</string>
+
+    <string name="settings_privacy">Privacy</string>
+    <string name="privacy_title">Privacy Notice</string>
+    <string name="privacy_intro">This notice explains how the app processes certain data to operate, provide features, and improve quality.</string>
+
+    <string name="privacy_analytics_heading">Analytics</string>
+    <string name="privacy_analytics_body">We may collect and process usage and interaction information (e.g., screens viewed, taps, feature usage, session duration) to understand how the app is used and to improve performance and user experience. These events are not designed to directly identify you; however, technical identifiers may be processed as part of normal operation.</string>
+
+    <string name="privacy_crashlytics_heading">Crash Reporting (Crashlytics)</string>
+    <string name="privacy_crashlytics_body">When an unexpected error occurs, crash reports may be generated and transmitted (e.g., stack traces, device/app configuration, and diagnostic information) in order to detect, investigate, and fix issues.</string>
+
+    <string name="privacy_ads_heading">Advertising (Google Mobile Ads / AdMob)</string>
+    <string name="privacy_ads_body">The app may display advertisements. Advertising services may use device identifiers and related technical information (such as the advertising ID, IP address, and ad interaction signals) for ad delivery, measurement, and (where applicable) personalization, subject to your device settings and applicable policies.</string>
+
+    <string name="privacy_notifications_heading">Notifications</string>
+    <string name="privacy_notifications_body">If you enable notifications, the app may send device notifications. Notification delivery may rely on service tokens/identifiers required to route messages to your device. You can manage notification permissions and preferences from your device settings.</string>
+
+    <string name="privacy_ack">By continuing to use the app, you acknowledge that the processing described in this notice may occur.</string>
+
+    <string name="collage_title">Collage</string>
+    <string name="collage_preview_none">No preview</string>
+
+    <string name="update_ready_title">Update ready</string>
+    <string name="update_ready_message">Restart the app to finish installing the update.</string>
+    <string name="update_ready_restart">Restart now</string>
+    <string name="update_ready_later">Later</string>
+</resources>

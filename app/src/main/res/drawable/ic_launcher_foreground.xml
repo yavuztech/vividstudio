@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <group android:scaleX="0.8"
+      android:scaleY="0.8"
+      android:translateX="10.8"
+      android:translateY="9.2">
+
+      <!-- Camera body outline -->
+      <path
+          android:fillColor="#00000000"
+          android:strokeColor="@color/ic_launcher_foreground"
+          android:strokeAlpha="0.9"
+          android:strokeWidth="5"
+          android:strokeLineJoin="round"
+          android:strokeLineCap="round"
+          android:pathData="M30,40
+              H42
+              L46,34
+              H62
+              L66,40
+              H78
+              Q84,40 84,46
+              V72
+              Q84,78 78,78
+              H30
+              Q24,78 24,72
+              V46
+              Q24,40 30,40 Z" />
+
+      <!-- Lens ring -->
+      <path
+          android:fillColor="#00000000"
+          android:strokeColor="@color/ic_launcher_foreground"
+          android:strokeAlpha="0.45"
+          android:strokeWidth="4"
+          android:strokeLineJoin="round"
+          android:strokeLineCap="round"
+          android:pathData="M54,46 A16,16 0 1,1 53.999,46" />
+
+      <!-- V inside lens (Vivid) -->
+      <path
+          android:fillColor="@color/ic_launcher_foreground"
+          android:fillAlpha="0.95"
+          android:pathData="M44,46 L54,70 L64,46 L59,46 L54,60 L49,46 Z" />
+
+      <!-- Small sparkle (Studio) -->
+      <path
+          android:fillColor="@color/ic_launcher_foreground"
+          android:fillAlpha="0.9"
+          android:pathData="M80,32 L81.6,36.8 L86.4,38.4 L81.6,40 L80,44.8 L78.4,40 L73.6,38.4 L78.4,36.8 Z" />
+  </group>
+</vector>

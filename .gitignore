@@ -1,0 +1,36 @@
+# Local signing (never commit)
+keystore.properties
+keystore/*.jks
+keystore/*.keystore
+keystore/*.p12
+
+# Exported build artifacts (don’t commit)
+*.apk
+*.aab
+*.ap_
+
+# Android
+**/build/
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Local SDK config
+local.properties
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# macOS
+.DS_Store
+
+# Python tooling (store asset generator)
+.venv-assets/
+__pycache__/
+
+# Firebase functions
+firebase-functions/node_modules/
+firebase-functions/.firebase/

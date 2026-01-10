@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<defaultsMap>
+    <!-- Master switch for update checks -->
+    <entry>
+        <key>update_enabled</key>
+        <value>true</value>
+    </entry>
+
+    <!-- Version codes used for Firebase-managed update policy -->
+    <entry>
+        <key>min_supported_version_code</key>
+        <value>1</value>
+    </entry>
+    <entry>
+        <key>latest_version_code</key>
+        <value>1</value>
+    </entry>
+
+    <!-- "immediate" or "flexible" -->
+    <entry>
+        <key>update_type</key>
+        <value>flexible</value>
+    </entry>
+
+    <!-- AI Enhance (online) -->
+    <entry>
+        <key>ai_enhance_enabled</key>
+        <value>false</value>
+    </entry>
+    <entry>
+        <key>ai_enhance_endpoint</key>
+        <value></value>
+    </entry>
+</defaultsMap>

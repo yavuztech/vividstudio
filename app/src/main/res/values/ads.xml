@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      NOTE:
+      - These are Google-provided TEST ad unit IDs.
+      - Replace with your real AdMob App ID / ad unit IDs before publishing.
+    -->
+    <string name="admob_app_id">ca-app-pub-7270012545381052~8546037912</string>
+
+    <string name="admob_banner_ad_unit_id">ca-app-pub-7270012545381052/6055605949</string>
+    <string name="admob_interstitial_ad_unit_id">ca-app-pub-7270012545381052/4742524275</string>
+    <string name="admob_rewarded_ad_unit_id">ca-app-pub-7270012545381052/7399126136</string>
+</resources>

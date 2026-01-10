@@ -1,0 +1,115 @@
+<resources>
+    <string name="app_name">VividStudio Fotoğraf Editör</string>
+
+    <string name="common_back">Geri</string>
+    <string name="common_original">Orijinal</string>
+    <string name="common_save">Kaydet</string>
+    <string name="common_saved">Kaydedildi</string>
+    <string name="common_error_with_message">Hata: %1$s</string>
+    <string name="common_preview_content_description">Önizleme</string>
+    <string name="common_error_prefix">Hata: %1$s</string>
+
+    <string name="permission_storage_required">Android 9 ve altı için depolama izni gerekli</string>
+
+    <!-- Errors -->
+    <string name="error_unexpected">Beklenmeyen hata</string>
+    <string name="error_bitmap_decode_failed">Görsel yüklenemedi</string>
+    <string name="error_no_images_selected">Hiç görsel seçilmedi</string>
+    <string name="error_collage_min_two_images">Kolaj için en az 2 fotoğraf seçin</string>
+    <string name="error_no_images_loaded">Görseller yüklenemedi</string>
+    <string name="error_no_collage_to_export">Dışa aktarılacak kolaj yok</string>
+    <string name="error_no_image_to_export">Dışa aktarılacak görsel yok</string>
+
+    <string name="error_ai_enhance_unavailable">Yapay zeka iyileştirme şu anda kullanılamıyor</string>
+    <string name="error_ai_enhance_failed">Yapay zeka iyileştirme başarısız oldu</string>
+
+    <string name="home_pick_photo">Galeriden foto seç</string>
+    <string name="home_pick_photo_desc">Tek bir fotoğrafı düzenle</string>
+    <string name="home_create_collage">Kolaj oluştur</string>
+    <string name="home_create_collage_desc">En fazla 5 fotoğrafı birleştir</string>
+    <string name="home_settings">Ayarlar</string>
+
+    <string name="editor_title">Editör</string>
+    <string name="editor_before">Önce</string>
+    <string name="editor_preview_none">Önizleme yok</string>
+    <string name="editor_undo">Geri Al</string>
+    <string name="editor_redo">İleri</string>
+
+    <string name="editor_rotate_left">Döndür -90</string>
+    <string name="editor_rotate_right">Döndür +90</string>
+
+    <string name="editor_crop">Kırp</string>
+    <string name="editor_crop_original">Orijinal</string>
+
+    <string name="editor_brightness">Parlaklık: %1$.2f</string>
+    <string name="editor_contrast">Kontrast: %1$.2f</string>
+    <string name="editor_saturation">Doygunluk: %1$.2f</string>
+    <string name="editor_warmth">Sıcaklık: %1$.2f</string>
+    <string name="editor_vignette">Vinyet: %1$.2f</string>
+    <string name="editor_sharpen">Keskinlik: %1$.2f</string>
+
+    <string name="editor_filters">Filtre</string>
+    <string name="editor_filter_none">Yok</string>
+    <string name="editor_filter_gray">Gri</string>
+    <string name="editor_filter_sepia">Sepya</string>
+    <string name="editor_filter_vintage">Nostalji</string>
+    <string name="editor_filter_matte">Mat</string>
+    <string name="editor_filter_vivid">Canlı</string>
+    <string name="editor_filter_cool">Soğuk</string>
+    <string name="editor_filter_warm">Sıcak</string>
+    <string name="editor_filter_noir">Siyah</string>
+    <string name="editor_filter_rose">Pembe</string>
+    <string name="editor_filter_ocean">Okyanus</string>
+    <string name="editor_filter_sunset">Günbatımı</string>
+
+    <string name="editor_preset_save">Preset Kaydet</string>
+    <string name="editor_reset">Sıfırla</string>
+    <string name="editor_presets">Presetler</string>
+
+    <string name="editor_ai_enhance">AI İyileştir</string>
+
+    <string name="preset_default_name">Preset %1$d</string>
+
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Cihaz teması</string>
+    <string name="settings_theme_light">Açık</string>
+    <string name="settings_theme_dark">Koyu</string>
+    <string name="settings_rate_app">Uygulamaya puan ver</string>
+    <string name="settings_notifications">Bildirimler</string>
+    <string name="settings_notifications_status_on">Açık</string>
+    <string name="settings_notifications_status_off">Kapalı</string>
+    <string name="settings_crashlytics_test">Test çökmesi gönder (debug)</string>
+    <string name="settings_export_quality">Dışa aktarma kalitesi: %1$d</string>
+    <string name="settings_default_saturation">Varsayılan doygunluk: %1$.2f</string>
+    <string name="settings_language">Dil</string>
+    <string name="settings_language_system">Cihaz dili</string>
+    <string name="settings_language_turkish">Türkçe</string>
+    <string name="settings_language_english">İngilizce</string>
+
+    <string name="settings_privacy">Gizlilik</string>
+    <string name="privacy_title">Gizlilik Bilgilendirmesi</string>
+    <string name="privacy_intro">İşbu bilgilendirme metni, uygulamanın çalışması, özelliklerin sunulması ve kalite iyileştirmeleri kapsamında belirli verilerin nasıl işlendiğini açıklar.</string>
+
+    <string name="privacy_analytics_heading">Analitik</string>
+    <string name="privacy_analytics_body">Uygulamanın kullanımını anlamak ve performansı/kullanıcı deneyimini geliştirmek amacıyla kullanım ve etkileşim bilgileri (ör. görüntülenen ekranlar, tıklamalar, özellik kullanımı, oturum süresi) toplanabilir ve işlenebilir. Bu olaylar doğrudan kimlik tespiti amacıyla tasarlanmamıştır; ancak olağan işleyiş kapsamında bazı teknik tanımlayıcılar işlenebilir.</string>
+
+    <string name="privacy_crashlytics_heading">Hata ve Çökme Raporlama (Crashlytics)</string>
+    <string name="privacy_crashlytics_body">Beklenmeyen bir hata oluştuğunda; sorunların tespiti, incelenmesi ve giderilmesi amacıyla çökme raporları oluşturulabilir ve iletilebilir (ör. hata yığın izleri, cihaz/uygulama yapılandırması ve tanılama bilgileri).</string>
+
+    <string name="privacy_ads_heading">Reklamlar (Google Mobile Ads / AdMob)</string>
+    <string name="privacy_ads_body">Uygulama içerisinde reklam gösterilebilir. Reklam hizmetleri; reklam sunumu, ölçümleme ve (uygulanabilir olduğu ölçüde) kişiselleştirme amaçlarıyla cihaz tanımlayıcıları ve ilgili teknik bilgileri (ör. reklam kimliği, IP adresi ve reklam etkileşim sinyalleri) cihaz ayarlarınıza ve yürürlükteki politikalara tabi olarak kullanabilir.</string>
+
+    <string name="privacy_notifications_heading">Bildirimler</string>
+    <string name="privacy_notifications_body">Bildirimleri etkinleştirmeniz halinde cihazınıza bildirim gönderilebilir. Bildirimlerin iletilmesi, mesajların cihazınıza yönlendirilmesi için gerekli hizmet belirteçleri/tanımlayıcıları kullanılmasını gerektirebilir. Bildirim izinlerini ve tercihlerinizi cihaz ayarlarından yönetebilirsiniz.</string>
+
+    <string name="privacy_ack">Uygulamayı kullanmaya devam ederek, bu bilgilendirmede açıklanan işlemenin gerçekleşebileceğini kabul ettiğinizi beyan etmiş olursunuz.</string>
+
+    <string name="collage_title">Kolaj</string>
+    <string name="collage_preview_none">Önizleme yok</string>
+
+    <string name="update_ready_title">Güncelleme hazır</string>
+    <string name="update_ready_message">Güncellemeyi tamamlamak için uygulamayı yeniden başlatın.</string>
+    <string name="update_ready_restart">Şimdi yeniden başlat</string>
+    <string name="update_ready_later">Sonra</string>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "551669895992",
+    "project_id": "vividstudio-app",
+    "storage_bucket": "vividstudio-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551669895992:android:b60cbfd9223333a52e67cd",
+        "android_client_info": {
+          "package_name": "com.yavuztech.vividstudio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1iFJ9_1hQZ4jgnB5ltXaWNb7_Dvf71Us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
